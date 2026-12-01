@@ -1,6 +1,6 @@
 # JSON Table Viewer Simple
 
-View any JSON file as a table, right inside VS Code.
+View any JSON file like a CSV — nested objects flattened into one table, right inside VS Code.
 
 ![JSON file opened as a table beside the editor](images/screenshot.png)
 
