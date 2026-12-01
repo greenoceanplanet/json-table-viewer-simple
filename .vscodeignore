@@ -2,3 +2,4 @@
 icon.svg
 *.json
 !package.json
+.gitignore
