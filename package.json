@@ -6,6 +6,7 @@
   "publisher": "greenoceanplanet",
   "license": "MIT",
   "icon": "icon.png",
+  "repository": { "type": "git", "url": "https://github.com/greenoceanplanet/json-table-viewer-simple" },
   "categories": ["Data Science", "Visualization", "Other"],
   "keywords": ["json", "table", "viewer", "grid"],
   "engines": { "vscode": "^1.80.0" },
