@@ -1,0 +1,4 @@
+.vscode/**
+icon.svg
+*.json
+!package.json

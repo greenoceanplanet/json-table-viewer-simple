@@ -1,0 +1,24 @@
+{
+  "name": "json-table-viewer-simple",
+  "displayName": "JSON Table Viewer Simple",
+  "description": "View JSON files as sortable, filterable, drill-down tables.",
+  "version": "0.2.0",
+  "publisher": "greenoceanplanet",
+  "license": "MIT",
+  "icon": "icon.png",
+  "categories": ["Data Science", "Visualization", "Other"],
+  "keywords": ["json", "table", "viewer", "grid"],
+  "engines": { "vscode": "^1.80.0" },
+  "main": "./extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "commands": [
+      { "command": "jsonTable.open", "title": "Open as Table", "category": "JSON Table", "icon": "$(table)" }
+    ],
+    "menus": {
+      "editor/title": [
+        { "command": "jsonTable.open", "when": "resourceLangId == json || resourceLangId == jsonc", "group": "navigation" }
+      ]
+    }
+  }
+}
